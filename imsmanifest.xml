@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="SCORMLY-course-b07f5e31-6a21-4c6c-859f-1c767ff8ed7b" version="1"
+  xmlns="http://www.imsglobal.org/xsd/imscp_v1p1"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_v1p3"
+  xmlns:adlseq="http://www.adlnet.org/xsd/adlseq_v1p3"
+  xmlns:adlnav="http://www.adlnet.org/xsd/adlnav_v1p3"
+  xmlns:imsss="http://www.imsglobal.org/xsd/imsss"
+  xmlns:lom="http://ltsc.ieee.org/xsd/LOM"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsglobal.org/xsd/imscp_v1p1 imscp_v1p1.xsd http://www.adlnet.org/xsd/adlcp_v1p3 adlcp_v1p3.xsd http://www.adlnet.org/xsd/adlseq_v1p3 adlseq_v1p3.xsd http://www.adlnet.org/xsd/adlnav_v1p3 adlnav_v1p3.xsd http://www.imsglobal.org/xsd/imsss imsss_v1p0.xsd http://ltsc.ieee.org/xsd/LOM lom.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>2004 4th Edition</schemaversion>
+    <lom:lom>
+      <lom:general>
+        <lom:title><lom:string language="en">DEMO: Preparing for Your Study Abroad in Japan</lom:string></lom:title>
+        <lom:language>en</lom:language>
+        <lom:description><lom:string language="en">A Demo Module by Colin Bechtel</lom:string></lom:description>
+      </lom:general>
+    </lom:lom>
+  </metadata>
+  <organizations default="ORG-1">
+    <organization identifier="ORG-1">
+      <title>DEMO: Preparing for Your Study Abroad in Japan</title>
+      <item identifier="ITEM-1" identifierref="RES-1">
+        <title>DEMO: Preparing for Your Study Abroad in Japan</title>
+        <imsss:sequencing>
+          <imsss:objectives>
+            <imsss:primaryObjective objectiveID="PRIMARYOBJ" satisfiedByMeasure="true">
+              <imsss:minNormalizedMeasure>0.85</imsss:minNormalizedMeasure>
+            </imsss:primaryObjective>
+            <imsss:objective objectiveID="QUIZ_block-3a3be352-7dc1-48b7-b2d7-4957aebd022f" />
+          </imsss:objectives>
+          <imsss:deliveryControls completionSetByContent="true" objectiveSetByContent="true" />
+        </imsss:sequencing>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES-1" type="webcontent" adlcp:scormType="sco" href="index.html">
+      <file href="index.html" />
+      <file href="player.css" />
+      <file href="player.js" />
+      <file href="kit.css" />
+      <file href="scorm.js" />
+      <file href="course-data.js" />
+      <file href="assets/images/b8bca04e-766b-4b88-b71d-fe1a10a74128.jpg" />
+      <file href="assets/images/f881d4fc-017f-4bc9-9201-b813cff07966.png" />
+    </resource>
+  </resources>
+</manifest>
