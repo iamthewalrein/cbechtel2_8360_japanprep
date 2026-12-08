@@ -49,6 +49,7 @@
       courseFailedText: 'You need {p}% to pass. Retake the tests in these lessons. Your progress is saved.',
       retakeLessons: 'Lessons with tests to retake',
       review: 'Review the course', watchToContinue: 'Watch the video to continue.',
+      answerToContinue: 'Answer correctly to continue.',
       close: 'Close', hotspotMarker: 'Marker {n}: {title}', hotspotProgress: 'Explored {n} of {total}',
       stepOf: 'Step {n} of {total}', goToStep: 'Go to step {n}',
       sequenceHint: 'Drag the items, or use the arrows, to put them in the right order.',
@@ -69,7 +70,7 @@
       openStep: 'Step {n}: {title}', exploredOf: 'Explored {n} of {total}', back: 'Back', startOver: 'Start over',
       baSlider: 'Compare: drag to show more of “{before}” or “{after}”',
       answerPlaceholder: 'Type your answer…', submitAnswer: 'Submit', answerSaved: 'Your answer is saved.',
-      editAnswer: 'Edit answer', sampleAnswer: 'Sample answer', continueLocked: 'Complete the tasks above to continue.',
+      editAnswer: 'Edit answer', sampleAnswer: 'Sample answer', continueLocked: 'Complete the block above to continue.',
       pageOf: 'Page {n} of {total}', unitWord: 'Unit', unitHeading: '{unit} {u}', unitLesson: '{unit} {u} · Lesson {n}', dottedLesson: 'Lesson {u}.{n}', lessonOnly: 'Lesson {n}' },
     uk: { prev: 'Назад', next: 'Далі', progress: 'Урок {n} з {total}',
       empty: 'У цьому уроці ще немає контенту.', submit: 'Відповісти', submitAll: 'Надіслати відповіді', retry: 'Спробувати ще раз',
@@ -84,6 +85,7 @@
       courseFailedText: 'Щоб скласти, потрібно {p}%. Перескладіть тести в цих уроках. Ваш прогрес збережено.',
       retakeLessons: 'Уроки з тестами для перескладання',
       review: 'Переглянути курс', watchToContinue: 'Перегляньте відео, щоб продовжити.',
+      answerToContinue: 'Відповідайте правильно, щоб продовжити.',
       close: 'Закрити', hotspotMarker: 'Мітка {n}: {title}', hotspotProgress: 'Переглянуто {n} з {total}',
       stepOf: 'Крок {n} з {total}', goToStep: 'Перейти до кроку {n}',
       sequenceHint: 'Перетягніть елементи або скористайтеся стрілками, щоб розставити їх у правильному порядку.',
@@ -104,7 +106,7 @@
       openStep: 'Крок {n}: {title}', exploredOf: 'Переглянуто {n} з {total}', back: 'Назад', startOver: 'Спочатку',
       baSlider: 'Порівняння: тягніть, щоб показати більше «{before}» або «{after}»',
       answerPlaceholder: 'Напишіть свою відповідь…', submitAnswer: 'Надіслати', answerSaved: 'Вашу відповідь збережено.',
-      editAnswer: 'Змінити відповідь', sampleAnswer: 'Приклад відповіді', continueLocked: 'Виконайте завдання вище, щоб продовжити.',
+      editAnswer: 'Змінити відповідь', sampleAnswer: 'Приклад відповіді', continueLocked: 'Завершіть блок вище, щоб продовжити.',
       pageOf: 'Сторінка {n} з {total}', unitWord: 'Розділ', unitHeading: '{unit} {u}', unitLesson: '{unit} {u} · Урок {n}', dottedLesson: 'Урок {u}.{n}', lessonOnly: 'Урок {n}' },
     es: { prev: 'Anterior', next: 'Siguiente', progress: 'Lección {n} de {total}',
       empty: 'Esta lección aún no tiene contenido.', submit: 'Enviar respuesta', submitAll: 'Enviar respuestas', retry: 'Intentar de nuevo',
@@ -119,6 +121,7 @@
       courseFailedText: 'Necesitas un {p} % para aprobar. Repite las pruebas de estas lecciones; tu progreso se ha guardado.',
       retakeLessons: 'Lecciones con pruebas por repetir',
       review: 'Repasar el curso', watchToContinue: 'Mira el video para continuar.',
+      answerToContinue: 'Responde correctamente para continuar.',
       close: 'Cerrar', hotspotMarker: 'Marcador {n}: {title}', hotspotProgress: 'Explorados: {n} de {total}',
       stepOf: 'Paso {n} de {total}', goToStep: 'Ir al paso {n}',
       sequenceHint: 'Arrastra los elementos, o usa las flechas, para ponerlos en el orden correcto.',
@@ -139,7 +142,7 @@
       openStep: 'Paso {n}: {title}', exploredOf: 'Explorados: {n} de {total}', back: 'Atrás', startOver: 'Empezar de nuevo',
       baSlider: 'Comparación: arrastra para ver más de «{before}» o de «{after}»',
       answerPlaceholder: 'Escribe tu respuesta…', submitAnswer: 'Enviar', answerSaved: 'Tu respuesta se ha guardado.',
-      editAnswer: 'Editar la respuesta', sampleAnswer: 'Respuesta de ejemplo', continueLocked: 'Completa las tareas anteriores para continuar.',
+      editAnswer: 'Editar la respuesta', sampleAnswer: 'Respuesta de ejemplo', continueLocked: 'Completa el bloque anterior para continuar.',
       pageOf: 'Página {n} de {total}', unitWord: 'Unidad', unitHeading: '{unit} {u}', unitLesson: '{unit} {u} · Lección {n}', dottedLesson: 'Lección {u}.{n}', lessonOnly: 'Lección {n}' },
     fr: { prev: 'Précédent', next: 'Suivant', progress: 'Leçon {n} sur {total}',
       empty: 'Cette leçon n’a pas encore de contenu.', submit: 'Valider la réponse', submitAll: 'Valider les réponses', retry: 'Réessayer',
@@ -154,6 +157,7 @@
       courseFailedText: 'Il faut {p} % pour valider le cours. Repassez les tests de ces leçons. Votre progression est enregistrée.',
       retakeLessons: 'Leçons dont les tests sont à repasser',
       review: 'Revoir le cours', watchToContinue: 'Regardez la vidéo pour continuer.',
+      answerToContinue: 'Répondez correctement pour continuer.',
       close: 'Fermer', hotspotMarker: 'Repère {n} : {title}', hotspotProgress: 'Explorés : {n} sur {total}',
       stepOf: 'Étape {n} sur {total}', goToStep: 'Aller à l’étape {n}',
       sequenceHint: 'Faites glisser les éléments, ou utilisez les flèches, pour les remettre dans le bon ordre.',
@@ -174,7 +178,7 @@
       openStep: 'Étape {n} : {title}', exploredOf: 'Explorés : {n} sur {total}', back: 'Retour', startOver: 'Recommencer',
       baSlider: 'Comparer : faites glisser pour voir davantage « {before} » ou « {after} »',
       answerPlaceholder: 'Saisissez votre réponse…', submitAnswer: 'Envoyer', answerSaved: 'Votre réponse est enregistrée.',
-      editAnswer: 'Modifier la réponse', sampleAnswer: 'Exemple de réponse', continueLocked: 'Terminez les activités ci-dessus pour continuer.',
+      editAnswer: 'Modifier la réponse', sampleAnswer: 'Exemple de réponse', continueLocked: 'Terminez le bloc ci-dessus pour continuer.',
       pageOf: 'Page {n} sur {total}', unitWord: 'Unité', unitHeading: '{unit} {u}', unitLesson: '{unit} {u} · Leçon {n}', dottedLesson: 'Leçon {u}.{n}', lessonOnly: 'Leçon {n}' },
     de: { prev: 'Zurück', next: 'Weiter', progress: 'Lektion {n} von {total}',
       empty: 'Diese Lektion hat noch keinen Inhalt.', submit: 'Antwort absenden', submitAll: 'Antworten absenden', retry: 'Erneut versuchen',
@@ -189,6 +193,7 @@
       courseFailedText: 'Zum Bestehen benötigen Sie {p} %. Wiederholen Sie die Tests in diesen Lektionen – Ihr Fortschritt ist gespeichert.',
       retakeLessons: 'Lektionen mit zu wiederholenden Tests',
       review: 'Kurs noch einmal ansehen', watchToContinue: 'Sehen Sie sich das Video an, um fortzufahren.',
+      answerToContinue: 'Antworten Sie richtig, um fortzufahren.',
       close: 'Schließen', hotspotMarker: 'Markierung {n}: {title}', hotspotProgress: '{n} von {total} erkundet',
       stepOf: 'Schritt {n} von {total}', goToStep: 'Zu Schritt {n}',
       sequenceHint: 'Ziehen Sie die Elemente oder verwenden Sie die Pfeile, um sie in die richtige Reihenfolge zu bringen.',
@@ -209,7 +214,7 @@
       openStep: 'Schritt {n}: {title}', exploredOf: '{n} von {total} erkundet', back: 'Zurück', startOver: 'Von vorn beginnen',
       baSlider: 'Vergleich: Ziehen Sie, um mehr von „{before}“ oder „{after}“ zu sehen',
       answerPlaceholder: 'Ihre Antwort eingeben…', submitAnswer: 'Absenden', answerSaved: 'Ihre Antwort wurde gespeichert.',
-      editAnswer: 'Antwort bearbeiten', sampleAnswer: 'Beispielantwort', continueLocked: 'Erledigen Sie die Aufgaben oben, um fortzufahren.',
+      editAnswer: 'Antwort bearbeiten', sampleAnswer: 'Beispielantwort', continueLocked: 'Schließen Sie den Block oben ab, um fortzufahren.',
       pageOf: 'Seite {n} von {total}', unitWord: 'Einheit', unitHeading: '{unit} {u}', unitLesson: '{unit} {u} · Lektion {n}', dottedLesson: 'Lektion {u}.{n}', lessonOnly: 'Lektion {n}' },
     it: { prev: 'Indietro', next: 'Avanti', progress: 'Lezione {n} di {total}',
       empty: 'Questa lezione non ha ancora contenuti.', submit: 'Invia risposta', submitAll: 'Invia risposte', retry: 'Riprova',
@@ -224,6 +229,7 @@
       courseFailedText: 'Per superarlo serve il {p}%. Ripeti i test di queste lezioni: i tuoi progressi sono salvati.',
       retakeLessons: 'Lezioni con test da ripetere',
       review: 'Rivedi il corso', watchToContinue: 'Guarda il video per continuare.',
+      answerToContinue: 'Rispondi correttamente per continuare.',
       close: 'Chiudi', hotspotMarker: 'Indicatore {n}: {title}', hotspotProgress: 'Esplorati: {n} su {total}',
       stepOf: 'Passaggio {n} di {total}', goToStep: 'Vai al passaggio {n}',
       sequenceHint: 'Trascina gli elementi, o usa le frecce, per metterli nell’ordine corretto.',
@@ -244,7 +250,7 @@
       openStep: 'Passaggio {n}: {title}', exploredOf: 'Esplorati: {n} su {total}', back: 'Indietro', startOver: 'Ricomincia da capo',
       baSlider: 'Confronto: trascina per vedere di più «{before}» o «{after}»',
       answerPlaceholder: 'Scrivi la tua risposta…', submitAnswer: 'Invia', answerSaved: 'La tua risposta è stata salvata.',
-      editAnswer: 'Modifica la risposta', sampleAnswer: 'Risposta di esempio', continueLocked: 'Completa le attività qui sopra per continuare.',
+      editAnswer: 'Modifica la risposta', sampleAnswer: 'Risposta di esempio', continueLocked: 'Completa il blocco qui sopra per continuare.',
       pageOf: 'Pagina {n} di {total}', unitWord: 'Unità', unitHeading: '{unit} {u}', unitLesson: '{unit} {u} · Lezione {n}', dottedLesson: 'Lezione {u}.{n}', lessonOnly: 'Lezione {n}' },
     nl: { prev: 'Vorige', next: 'Volgende', progress: 'Les {n} van {total}',
       empty: 'Deze les heeft nog geen inhoud.', submit: 'Antwoord versturen', submitAll: 'Antwoorden versturen', retry: 'Opnieuw proberen',
@@ -259,6 +265,7 @@
       courseFailedText: 'Je hebt {p}% nodig om te slagen. Maak de toetsen in deze lessen opnieuw; je voortgang is opgeslagen.',
       retakeLessons: 'Lessen met toetsen om opnieuw te maken',
       review: 'Cursus nog eens bekijken', watchToContinue: 'Bekijk de video om verder te gaan.',
+      answerToContinue: 'Antwoord correct om verder te gaan.',
       close: 'Sluiten', hotspotMarker: 'Markering {n}: {title}', hotspotProgress: '{n} van {total} bekeken',
       stepOf: 'Stap {n} van {total}', goToStep: 'Ga naar stap {n}',
       sequenceHint: 'Sleep de items, of gebruik de pijlen, om ze in de juiste volgorde te zetten.',
@@ -279,7 +286,7 @@
       openStep: 'Stap {n}: {title}', exploredOf: '{n} van {total} bekeken', back: 'Terug', startOver: 'Opnieuw beginnen',
       baSlider: 'Vergelijken: sleep om meer van ‘{before}’ of ‘{after}’ te zien',
       answerPlaceholder: 'Typ je antwoord…', submitAnswer: 'Versturen', answerSaved: 'Je antwoord is opgeslagen.',
-      editAnswer: 'Antwoord bewerken', sampleAnswer: 'Voorbeeldantwoord', continueLocked: 'Rond de opdrachten hierboven af om verder te gaan.',
+      editAnswer: 'Antwoord bewerken', sampleAnswer: 'Voorbeeldantwoord', continueLocked: 'Rond het blok hierboven af om verder te gaan.',
       pageOf: 'Pagina {n} van {total}', unitWord: 'Eenheid', unitHeading: '{unit} {u}', unitLesson: '{unit} {u} · Les {n}', dottedLesson: 'Les {u}.{n}', lessonOnly: 'Les {n}' },
     pt: { prev: 'Anterior', next: 'Próximo', progress: 'Lição {n} de {total}',
       empty: 'Esta lição ainda não tem conteúdo.', submit: 'Enviar resposta', submitAll: 'Enviar respostas', retry: 'Tentar novamente',
@@ -294,6 +301,7 @@
       courseFailedText: 'São necessários {p}% para a aprovação. Refaça os testes destas lições. Seu progresso está salvo.',
       retakeLessons: 'Lições com testes para refazer',
       review: 'Revisar o curso', watchToContinue: 'Assista ao vídeo para continuar.',
+      answerToContinue: 'Responda corretamente para continuar.',
       close: 'Fechar', hotspotMarker: 'Marcador {n}: {title}', hotspotProgress: 'Explorados: {n} de {total}',
       stepOf: 'Etapa {n} de {total}', goToStep: 'Ir para a etapa {n}',
       sequenceHint: 'Arraste os itens, ou use as setas, para colocá-los na ordem correta.',
@@ -314,7 +322,7 @@
       openStep: 'Etapa {n}: {title}', exploredOf: 'Explorados: {n} de {total}', back: 'Voltar', startOver: 'Começar de novo',
       baSlider: 'Comparar: arraste para ver mais de “{before}” ou de “{after}”',
       answerPlaceholder: 'Digite sua resposta…', submitAnswer: 'Enviar', answerSaved: 'Sua resposta foi salva.',
-      editAnswer: 'Editar resposta', sampleAnswer: 'Exemplo de resposta', continueLocked: 'Conclua as tarefas acima para continuar.',
+      editAnswer: 'Editar resposta', sampleAnswer: 'Exemplo de resposta', continueLocked: 'Conclua o bloco acima para continuar.',
       pageOf: 'Página {n} de {total}', unitWord: 'Unidade', unitHeading: '{unit} {u}', unitLesson: '{unit} {u} · Lição {n}', dottedLesson: 'Lição {u}.{n}', lessonOnly: 'Lição {n}' },
   };
   // Browser-based default; resume() refines it from the course settings / LMS.
@@ -507,7 +515,7 @@
   // score, per-block objectives, the 'quiz' completion rule, linear gating).
   var SCORED = { quiz: true, ordering: true, fillBlanks: true };
 
-  var state = { course: null, lessonIndex: 0, visited: {}, continued: {}, watched: {}, reflections: {}, quizResults: {}, quizzes: [], quizIndexById: {}, interactionIndex: 0, sessionStart: 0, complete: false, finished: false, summary: null, learner: null, lmsMode: 'normal',
+  var state = { course: null, lessonIndex: 0, visited: {}, continued: {}, cleared: {}, reflections: {}, quizResults: {}, quizzes: [], quizIndexById: {}, interactionIndex: 0, sessionStart: 0, complete: false, finished: false, summary: null, learner: null, lmsMode: 'normal',
     onIntro: false, navDirection: null, revealed: {}, menuOpen: false, page: 0 };
   // Set at boot to the unload handler, so the completion screen's "Exit course"
   // button can end the LMS session the same way closing the window does.
@@ -691,11 +699,21 @@
       return b.type === 'continue' && b.data.mode === 'restricted';
     });
   }
-  // Videos in a lesson that must be watched before advancing.
-  function requiredVideos(lesson) {
-    return (lesson.blocks || []).filter(function (b) {
-      return b.type === 'video' && b.data.requireWatch;
-    });
+  // Blocks that must be finished before advancing, whatever the gates:
+  // videos that require watching, scored blocks that require the right answers.
+  function isRequired(b) {
+    return (b.type === 'video' && !!b.data.requireWatch) || (!!SCORED[b.type] && !!b.data.requireCorrect);
+  }
+  // A required block finished (state.cleared stays set, so a later retry of a
+  // solved block doesn't lock the learner again). A solved block also counts by
+  // its 100% score: resume data too big for the LMS drops 'w' first.
+  function requiredDone(b) {
+    return !!state.cleared[b.id] || (!!SCORED[b.type] && state.quizResults[b.id] >= 100);
+  }
+  // Under a scored block that requires the right answers, until it is solved.
+  function scoreGate(b) {
+    return b.data.requireCorrect && !requiredDone(b)
+      ? h('p', { class: 'quiz-gate', text: t('answerToContinue') }) : null;
   }
   // Scored blocks (quizzes & exercises) in a lesson, and whether they've all
   // been answered.
@@ -705,14 +723,14 @@
     });
   }
   // Per-block gates that block advancing in any navigation mode: restricted
-  // Continue gates passed AND every required video watched.
+  // Continue gates passed AND every required block finished.
   function gatesSatisfied(lesson) {
     if (!lesson) return true;
     return lessonGates(lesson).every(function (b) { return state.continued[b.id]; })
-      && requiredVideos(lesson).every(function (b) { return state.watched[b.id]; });
+      && (lesson.blocks || []).filter(isRequired).every(requiredDone);
   }
   // Lessons still blocking course completion: not visited, gates or required
-  // videos open, or (under the 'quiz' rule) scored blocks unanswered.
+  // blocks open, or (under the 'quiz' rule) scored blocks unanswered.
   function unfinishedLessons() {
     var quizRule = settings().completion === 'quiz';
     var out = [];
@@ -737,16 +755,17 @@
     }
     return true;
   }
-  // Finished tasks for restricted Continue gates: scored blocks answered,
-  // reflections submitted, required videos watched.
+  // Finished tasks for restricted Continue gates: required blocks finished
+  // (videos watched, quizzes solved), other scored blocks answered,
+  // reflections submitted.
   function taskDone(b) {
+    if (isRequired(b)) return requiredDone(b);
     if (SCORED[b.type]) return state.quizResults[b.id] != null;
     if (b.type === 'reflection') return state.reflections[b.id] != null;
-    if (b.type === 'video' && b.data.requireWatch) return !!state.watched[b.id];
     return true;
   }
   // A restricted Continue stays locked until every task above it on its page
-  // is done. Any page break also waits for the required videos on its page:
+  // is done. Any page break also waits for the required blocks on its page:
   // past it they are out of sight, yet still needed to leave the lesson.
   function continueLocked(b) {
     if (state.continued[b.id]) return false;
@@ -759,7 +778,7 @@
     for (var j = 0; j < at; j++) if (isPageBreak(blocks, j)) from = j + 1;
     for (var k = from; k < at; k++) {
       var above = blocks[k];
-      if (restricted ? !taskDone(above) : above.type === 'video' && above.data.requireWatch && !state.watched[above.id]) return true;
+      if (restricted ? !taskDone(above) : isRequired(above) && !requiredDone(above)) return true;
     }
     return false;
   }
@@ -1020,8 +1039,8 @@
   // Mark a required video as watched and update gating without re-rendering
   // (which would reset the video element).
   function markWatched(id) {
-    if (state.watched[id]) return;
-    state.watched[id] = true;
+    if (state.cleared[id]) return;
+    state.cleared[id] = true;
     reportProgress();
     refreshGating();
   }
@@ -1037,7 +1056,7 @@
     document.querySelectorAll('.outline-item[data-lesson]').forEach(function (el) {
       el.disabled = !canReachLesson(Number(el.getAttribute('data-lesson')));
     });
-    Object.keys(state.watched).forEach(function (id) {
+    Object.keys(state.cleared).forEach(function (id) {
       var hint = document.getElementById('vgate-' + id);
       if (hint) hint.style.display = 'none';
     });
@@ -1158,10 +1177,10 @@
 
   // ── Resume state (suspend_data) ──────────────────────────────────────────
   // Keys: l=lesson, p=page within it (omitted on the first), v=visited indices, q=scores by block id, c=passed
-  // restricted "Continue" gates, w=watched required videos. When the runtime
+  // restricted "Continue" gates, w=finished required blocks (watched videos, solved quizzes). When the runtime
   // reports a size limit (SCORM 1.2: 4096 chars) and the state outgrows it, it
   // is shrunk step by step, never silently: block ids become ordinals and
-  // visited lists become ranges (z=1), then the gate/video maps are dropped.
+  // visited lists become ranges (z=1), then the gate/required-block maps are dropped.
   // Lesson position and scores are always kept.
   function blockOrdinals() {
     var list = [];
@@ -1193,7 +1212,7 @@
     var visited = Object.keys(state.visited).map(Number);
     var str = JSON.stringify({
       l: state.lessonIndex, v: visited, q: state.quizResults,
-      c: Object.keys(state.continued), w: Object.keys(state.watched),
+      c: Object.keys(state.continued), w: Object.keys(state.cleared),
       p: state.page || undefined,
     });
     var limit = (SCORM.suspendLimit && SCORM.suspendLimit()) || 0;
@@ -1209,10 +1228,10 @@
       if (n >= 0) q[n] = Math.round(state.quizResults[id]);
     });
     var compact = { l: state.lessonIndex, p: state.page || undefined, z: 1, v: toRanges(visited), q: q,
-      c: toRanges(ord(Object.keys(state.continued))), w: toRanges(ord(Object.keys(state.watched))) };
+      c: toRanges(ord(Object.keys(state.continued))), w: toRanges(ord(Object.keys(state.cleared))) };
     var steps = [
       [],               // compact encoding only
-      ['w'],            // then forget watched videos
+      ['w'],            // then forget finished required blocks
       ['w', 'c'],       // then passed gates
       ['w', 'c', 'v'],  // then visited lessons
     ];
@@ -1239,13 +1258,13 @@
       state.quizResults = q;
       if (saved.v) fromRanges(saved.v).forEach(function (i) { state.visited[i] = true; });
       if (saved.c) fromRanges(saved.c).forEach(function (n) { if (ids[n]) state.continued[ids[n]] = true; });
-      if (saved.w) fromRanges(saved.w).forEach(function (n) { if (ids[n]) state.watched[ids[n]] = true; });
+      if (saved.w) fromRanges(saved.w).forEach(function (n) { if (ids[n]) state.cleared[ids[n]] = true; });
       return;
     }
     (saved.v || []).forEach(function (i) { state.visited[i] = true; });
     state.quizResults = saved.q || {};
     (saved.c || []).forEach(function (id) { state.continued[id] = true; });
-    (saved.w || []).forEach(function (id) { state.watched[id] = true; });
+    (saved.w || []).forEach(function (id) { state.cleared[id] = true; });
   }
 
   function render() {
@@ -1504,7 +1523,15 @@
   // ── Block wrappers, entrance animations, lesson transitions ──────────────
   var BACKGROUNDS = { muted: 1, soft: 1, accent: 1, gradient: 1, dark: 1, image: 1 };
   var DARK_BG = { accent: 1, gradient: 1, dark: 1, image: 1 };
-  var PADDINGS = { compact: 1, normal: 1, spacious: 1 };
+  var PADDINGS = { compact: 1, normal: 1, spacious: 1, custom: 1 };
+  var PAD_MAX = 160;
+
+  // Custom padding in px: whole, 0..PAD_MAX, anything else 0 (as padPx in
+  // the builder's styleClasses.ts).
+  function padPx(v) {
+    var n = typeof v === 'number' && isFinite(v) ? Math.round(v) : 0;
+    return Math.min(PAD_MAX, Math.max(0, n));
+  }
 
   function blockAnimation() {
     if (motionReduced() || typeof IntersectionObserver === 'undefined') return 'none';
@@ -1517,22 +1544,37 @@
     return tr === 'slide' ? ' lesson-enter-slide-' + state.navDirection : ' lesson-enter-fade';
   }
 
-  // Panel styling (settings.background / spacing) + animation class. Blocks
+  // Panel styling (settings.background / spacing / custom padding) + animation class. Blocks
   // already revealed in this lesson (re-renders after a gate) don't animate again.
   function wrapBlock(b, el, anim) {
     var s = b.settings || {};
     var bg = BACKGROUNDS[s.background] ? s.background : null;
-    var cls = 'blk blk-pad-' + (PADDINGS[s.spacing] ? s.spacing : 'normal');
+    var pad = PADDINGS[s.spacing] ? s.spacing : 'normal';
+    var cls = 'blk blk-pad-' + pad;
     if (s.width === 'narrow' || s.width === 'wide' || s.width === 'full') cls += ' blk-' + s.width;
     if (bg) cls += ' blk-has-bg' + (DARK_BG[bg] ? ' blk-on-dark' : '');
     if (anim !== 'none' && !state.revealed[b.id]) cls += ' anim-' + anim;
     var w = h('div', { class: cls, 'data-bg': bg, 'data-block': b.id }, el);
+    if (pad === 'custom') {
+      w.style.setProperty('--blk-pt', padPx(s.paddingTop) + 'px');
+      w.style.setProperty('--blk-pb', padPx(s.paddingBottom) + 'px');
+    }
     // Photo panel: the image under a dimming gradient (same as the builder).
     if (bg === 'image' && s.backgroundImage) {
       w.style.backgroundImage = 'linear-gradient(rgb(10 12 20 / 0.55), rgb(10 12 20 / 0.62)), url("' +
         String(s.backgroundImage).replace(/"/g, '%22') + '")';
     }
     return w;
+  }
+
+  // Neighbours with one of these backgrounds read as one panel (blocks.css):
+  // the panel comes in as a whole, with its first block, so no seam opens
+  // between its parts while they move. Mirrors the builder's preview.
+  var PANEL_BGS = { muted: 1, soft: 1, accent: 1, gradient: 1, dark: 1 };
+  function joinsPrev(el) {
+    var bg = el.getAttribute('data-bg');
+    var prev = el.previousElementSibling;
+    return !!(bg && PANEL_BGS[bg] && prev && prev.classList.contains('blk') && prev.getAttribute('data-bg') === bg);
   }
 
   var revealObserver = null;
@@ -1542,19 +1584,32 @@
     if (!els.length || typeof IntersectionObserver === 'undefined') return;
     var last = 0;
     var step = 0;
+    function reveal(el, delay) {
+      el.style.animationDelay = delay;
+      el.classList.add('is-in');
+      state.revealed[el.getAttribute('data-block')] = true;
+    }
     revealObserver = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
         if (!e.isIntersecting) return;
         var now = Date.now();
         step = now - last < 120 ? step + 1 : 0;
         last = now;
-        e.target.style.animationDelay = Math.min(step, 5) * 80 + 'ms';
-        e.target.classList.add('is-in');
-        state.revealed[e.target.getAttribute('data-block')] = true;
+        var delay = Math.min(step, 5) * 80 + 'ms';
+        reveal(e.target, delay);
+        // The rest of its panel comes in with it.
+        for (var next = e.target.nextElementSibling; next && joinsPrev(next); next = next.nextElementSibling) {
+          if (/\banim-/.test(next.className) && !next.classList.contains('is-in')) reveal(next, delay);
+        }
         revealObserver.unobserve(e.target);
       });
     }, { rootMargin: '0px 0px -8% 0px' });
-    Array.prototype.forEach.call(els, function (el) { revealObserver.observe(el); });
+    // Only the first waiting block of a panel is watched; the block before it
+    // may be shown already (a passed Continue between them renders nothing).
+    Array.prototype.forEach.call(els, function (el) {
+      var prev = el.previousElementSibling;
+      if (!joinsPrev(el) || !/\banim-/.test(prev.className) || prev.classList.contains('is-in')) revealObserver.observe(el);
+    });
   }
 
   // Completion screen shown after the learner clicks Finish.
@@ -1901,6 +1956,9 @@
     switch (d.style) {
       case 'spacer': return h('div', { class: 'sc-spacer', 'aria-hidden': 'true' });
       case 'gradient': return h('hr', { class: 'sc-divider sc-divider-gradient' });
+      case 'double': return h('hr', { class: 'sc-divider sc-divider-double' });
+      case 'bar': return h('hr', { class: 'sc-divider sc-divider-bar' });
+      case 'arrow': return h('div', { class: 'sc-divider sc-divider-arrow', role: 'separator' }, h('span', { 'aria-hidden': 'true' }));
       case 'dots': return h('div', { class: 'sc-divider sc-divider-dots', role: 'separator' }, [h('span'), h('span'), h('span')]);
       case 'ornament': return h('div', { class: 'sc-divider sc-divider-ornament', role: 'separator' }, h('span', { 'aria-hidden': 'true', text: '\u2726' }));
       case 'wave': return h('div', { class: 'sc-divider sc-divider-wave', role: 'separator' });
@@ -2337,13 +2395,13 @@
       });
       caption.textContent = imgs[index].caption || '';
     }
+    var prev = null;
+    var next = null;
     if (total > 1) {
-      var prev = h('button', { type: 'button', class: 'sc-carousel-btn sc-prev', 'aria-label': t('prevSlide'), onclick: function () { go(index - 1); } });
+      prev = h('button', { type: 'button', class: 'sc-carousel-btn sc-prev', 'aria-label': t('prevSlide'), onclick: function () { go(index - 1); } });
       prev.innerHTML = CHEVRON.left;
-      var next = h('button', { type: 'button', class: 'sc-carousel-btn sc-next', 'aria-label': t('nextSlide'), onclick: function () { go(index + 1); } });
+      next = h('button', { type: 'button', class: 'sc-carousel-btn sc-next', 'aria-label': t('nextSlide'), onclick: function () { go(index + 1); } });
       next.innerHTML = CHEVRON.right;
-      viewport.appendChild(prev);
-      viewport.appendChild(next);
       var startX = null;
       viewport.addEventListener('pointerdown', function (e) { startX = e.clientX; });
       viewport.addEventListener('pointercancel', function () { startX = null; });
@@ -2359,9 +2417,11 @@
       dots.push(d);
       return d;
     })) : null;
+    // Prev / next sit with the dots: over the image on wide screens, beside
+    // the dots on a phone (blocks.css).
     var root = h('div', { class: 'sc-carousel', role: 'region', 'aria-roledescription': 'carousel', 'aria-label': t('carousel'), tabindex: '0' }, [
       viewport,
-      h('div', { class: 'sc-carousel-foot' }, [caption, dotsEl]),
+      h('div', { class: 'sc-carousel-foot' }, [caption, dotsEl ? h('div', { class: 'sc-carousel-nav' }, [prev, dotsEl, next]) : null]),
     ]);
     root.addEventListener('keydown', function (e) {
       if (e.target !== root) return;
@@ -2440,7 +2500,7 @@
     video.addEventListener('ended', function () { markWatched(b.id); });
 
     var wrap = h('div', { class: 'video-required' }, [video]);
-    if (!state.watched[b.id]) {
+    if (!state.cleared[b.id]) {
       wrap.appendChild(h('p', { id: 'vgate-' + b.id, class: 'video-gate', text: t('watchToContinue') }));
     }
     return withTranscript(wrap, b.data.transcript);
@@ -3002,6 +3062,8 @@
         wrap.appendChild(card);
       });
 
+      // Inside the result, so it is announced with the score.
+      var gate = scoreGate(b);
       if (submitted) {
         var score = computeScore();
         var passed = score >= data.passingScore;
@@ -3009,13 +3071,17 @@
           h('p', { class: 'quiz-score', text: t('yourScore', { s: score }) }),
           h('p', { class: (passed ? 'passed' : 'failed'), style: 'font-weight:500;margin:4px 0 0',
             text: passed ? t('passed') : t('failed') }),
-          h('button', { class: 'btn btn-outline', style: 'margin-top:12px', text: t('retry'),
-            onclick: function () { submitted = false; answers = {}; rollChoices(); openedAt = Date.now(); build(); focusFirstControl(wrap); } }),
+          gate,
+          // All correct: nothing left to try again.
+          score < 100 ? h('button', { class: 'btn btn-outline', style: 'margin-top:12px', text: t('retry'),
+            onclick: function () { submitted = false; answers = {}; rollChoices(); openedAt = Date.now(); build(); focusFirstControl(wrap); } }) : null,
         ]);
         wrap.appendChild(res);
       } else {
         wrap.appendChild(h('button', { class: 'btn', text: (data.questions || []).length > 1 ? t('submitAll') : t('submit'),
-          onclick: function () { submitted = true; build(); recordScore(); announceResult(wrap); } }));
+          // Score first: the rebuilt result shows whether the quiz is solved.
+          onclick: function () { submitted = true; recordScore(); build(); announceResult(wrap); } }));
+        if (gate) wrap.appendChild(gate);
       }
       // Rebuilding replaces the DOM; keep keyboard focus on a moved item's arrow.
       if (focusKey) {
@@ -3058,6 +3124,7 @@
     function recordScore() {
       var rawScore = computeScore();
       state.quizResults[b.id] = rawScore;
+      if (data.requireCorrect && rawScore >= 100) state.cleared[b.id] = true;
       var latency = (Date.now() - openedAt) / 1000;
 
       // Record each question as a SCORM interaction (LMS analytics).
@@ -3189,6 +3256,7 @@
   // 'QUIZ_<id>' (the manifest declares the same ids), course score, gating.
   function commitExerciseScore(b, rawScore, label) {
     state.quizResults[b.id] = rawScore;
+    if (b.data.requireCorrect && rawScore >= 100) state.cleared[b.id] = true;
     var passed = rawScore >= (b.data.passingScore || 0);
     SCORM.setObjective(state.quizIndexById[b.id] || 0, {
       id: 'QUIZ_' + b.id,
@@ -3228,14 +3296,26 @@
     if (el) el.focus();
   }
 
-  function exerciseFooter(submitted, score, passingScore, onSubmit, onRetry) {
-    if (!submitted) return h('button', { class: 'btn', text: t('submit'), onclick: onSubmit });
+  // With requireCorrect, the "answer correctly" hint until solved (in the
+  // result once submitted, so it is announced with the score).
+  function exerciseFooter(b, submitted, score, passingScore, onSubmit, onRetry) {
+    var gate = scoreGate(b);
+    if (!submitted) {
+      var btn = h('button', { class: 'btn', text: t('submit'), onclick: onSubmit });
+      if (!gate) return btn;
+      var out = document.createDocumentFragment();
+      out.appendChild(btn);
+      out.appendChild(gate);
+      return out;
+    }
     var passed = score >= passingScore;
     return h('div', { class: 'quiz-result' }, [
       h('p', { class: 'quiz-score', text: t('yourScore', { s: score }) }),
       h('p', { class: (passed ? 'passed' : 'failed'), style: 'font-weight:500;margin:4px 0 0',
         text: passed ? t('passed') : t('failed') }),
-      h('button', { class: 'btn btn-outline', style: 'margin-top:12px', text: t('retry'), onclick: onRetry }),
+      gate,
+      // All correct: nothing left to try again.
+      score < 100 ? h('button', { class: 'btn btn-outline', style: 'margin-top:12px', text: t('retry'), onclick: onRetry }) : null,
     ]);
   }
 
@@ -3334,8 +3414,9 @@
       if (data.prompt) wrap.appendChild(h('p', { class: 'quiz-prompt', text: data.prompt }));
       if (!submitted) wrap.appendChild(h('p', { class: 'ord-hint', text: t(isSequence ? 'sequenceHint' : 'categoriesHint') }));
       if (isSequence) buildSequence(reveal); else buildCategories(reveal);
-      wrap.appendChild(exerciseFooter(submitted, computeScore(), data.passingScore,
-        function () { submitted = true; build(); recordScore(); announceResult(wrap); },
+      // Score first: the rebuilt footer shows whether the block is solved.
+      wrap.appendChild(exerciseFooter(b, submitted, computeScore(), data.passingScore,
+        function () { submitted = true; recordScore(); build(); announceResult(wrap); },
         function () { reset(); build(); focusFirstControl(wrap); }));
       // Rebuilding replaces the DOM; keep keyboard focus on the moved control.
       if (focusKey) {
@@ -3515,8 +3596,9 @@
       var reveal = submitted && showAnswers;
       wrap.innerHTML = '';
       wrap.appendChild(blanksText(segments, responses, options, isSelect, strict, submitted, reveal));
-      wrap.appendChild(exerciseFooter(submitted, computeScore(), data.passingScore,
-        function () { submitted = true; build(); recordScore(); announceResult(wrap); },
+      // Score first: the rebuilt footer shows whether the block is solved.
+      wrap.appendChild(exerciseFooter(b, submitted, computeScore(), data.passingScore,
+        function () { submitted = true; recordScore(); build(); announceResult(wrap); },
         function () { reset(); build(); focusFirstControl(wrap); }));
     }
 

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<manifest identifier="SCORMLY-course-b07f5e31-6a21-4c6c-859f-1c767ff8ed7b" version="1"
+<manifest identifier="SCORMLY-course-b07f5e31-6a21-4c5c-859f-1c767ff8ed7b" version="1"
   xmlns="http://www.imsglobal.org/xsd/imscp_v1p1"
   xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_v1p3"
   xmlns:adlseq="http://www.adlnet.org/xsd/adlseq_v1p3"
@@ -13,23 +13,28 @@
     <schemaversion>2004 4th Edition</schemaversion>
     <lom:lom>
       <lom:general>
-        <lom:title><lom:string language="en">DEMO: Preparing for Your Study Abroad in Japan</lom:string></lom:title>
+        <lom:title><lom:string language="en">Preparing for Your Study Abroad in Japan</lom:string></lom:title>
         <lom:language>en</lom:language>
-        <lom:description><lom:string language="en">A Demo Module by Colin Bechtel</lom:string></lom:description>
+        <lom:description><lom:string language="en">by Colin Bechtel</lom:string></lom:description>
       </lom:general>
     </lom:lom>
   </metadata>
   <organizations default="ORG-1">
     <organization identifier="ORG-1">
-      <title>DEMO: Preparing for Your Study Abroad in Japan</title>
+      <title>Preparing for Your Study Abroad in Japan</title>
       <item identifier="ITEM-1" identifierref="RES-1">
-        <title>DEMO: Preparing for Your Study Abroad in Japan</title>
+        <title>Preparing for Your Study Abroad in Japan</title>
         <imsss:sequencing>
           <imsss:objectives>
             <imsss:primaryObjective objectiveID="PRIMARYOBJ" satisfiedByMeasure="true">
               <imsss:minNormalizedMeasure>0.85</imsss:minNormalizedMeasure>
             </imsss:primaryObjective>
+            <imsss:objective objectiveID="QUIZ_block-99043855-889f-4fc1-844c-92bdbf811bf0" />
             <imsss:objective objectiveID="QUIZ_block-3a3be352-7dc1-48b7-b2d7-4957aebd022f" />
+            <imsss:objective objectiveID="QUIZ_block-68fede74-46c2-4b98-a715-843e8d4a57ee" />
+            <imsss:objective objectiveID="QUIZ_block-eaca6eff-c5ff-4c6d-80ce-634a532c8e45" />
+            <imsss:objective objectiveID="QUIZ_block-ad0fa551-09e7-42ae-b7ef-3f3984b9e7bc" />
+            <imsss:objective objectiveID="QUIZ_block-14ae18c7-3e67-4803-9439-e28518a1dc4e" />
           </imsss:objectives>
           <imsss:deliveryControls completionSetByContent="true" objectiveSetByContent="true" />
         </imsss:sequencing>
@@ -44,8 +49,21 @@
       <file href="kit.css" />
       <file href="scorm.js" />
       <file href="course-data.js" />
+      <file href="assets/images/ce2ba0d5-19d9-4d5f-aede-7670b3a078ee.png" />
+      <file href="assets/images/8d639e78-79ca-4e83-957c-954cbf9e4b7d.png" />
+      <file href="assets/images/58f281c0-a0ad-42e6-8efc-4e95403a579f.jpg" />
+      <file href="assets/images/e3463706-ecac-4621-b7d7-52d970528e92.jpg" />
+      <file href="assets/images/fa78e752-8116-485c-a452-1f09fde3b0b0.jpg" />
+      <file href="assets/images/0b83a9d3-3099-4eed-b5e9-062b8d334de0.jpg" />
+      <file href="assets/images/28fe05fc-1851-4f7a-9e8e-12594ca571a3.jpg" />
+      <file href="assets/images/3487f64c-b085-40cb-af6b-0b2ef97fe002.jpg" />
+      <file href="assets/images/0ed209f4-629f-41d3-a63b-5a96262a59b1.webp" />
       <file href="assets/images/b8bca04e-766b-4b88-b71d-fe1a10a74128.jpg" />
+      <file href="assets/images/b18d1e37-c74f-44c5-92f5-d9d16f5a6577.png" />
       <file href="assets/images/f881d4fc-017f-4bc9-9201-b813cff07966.png" />
+      <file href="assets/images/2038608f-6349-4a62-9409-0dec3bc24c67.jpg" />
+      <file href="assets/images/ae273602-0727-479d-a03a-1fcd076a0aa9.jpg" />
+      <file href="assets/images/44164d16-94d0-483d-b8ee-a43a96b356bc.jpg" />
     </resource>
   </resources>
 </manifest>
